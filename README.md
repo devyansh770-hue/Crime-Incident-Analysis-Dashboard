@@ -10,6 +10,7 @@ This Power BI dashboard provides a comprehensive analytical view of crime incide
 -Support strategic planning and preventive policing decisions
 
 🧩 Dashboard Structure
+
 1️⃣ Crime Overview
 Key KPIs displayed:
 -Total Crimes
